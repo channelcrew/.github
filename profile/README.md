@@ -18,6 +18,35 @@ Free, MIT licence, no sign-up.
 | <img src="images/lesson.gif" alt="A coding lesson: the code types itself, then the real output appears" width="240"> | <img src="images/insights.png" alt="Report with the most viewed videos and what went together with more views" width="520"> |
 | Made with channelcrew-lessons | Made with channelcrew-insights. The numbers in this picture are invented |
 
+## Real results so far
+
+From the maker's own two channels, read in YouTube Studio on 31 December 2026. The videos were made with the
+earlier private version these projects grew out of. Channel names are left out.
+
+| Short | Views | Unique viewers | Published |
+|---|---|---|---|
+| Gaming clip | 1.1K | 444 | 20 December 2026 |
+| Gaming clip | 1.0K | 181 | 21 December 2026 |
+| Gaming clip | 910 | 145 | 25 December 2026 |
+| Python lesson: lists | 1.1K | 406 | 22 November 2026 |
+| Python lesson: number types and text | 600 | 260 | 22 November 2026 |
+
+**These are chosen examples, not the average.** The grey area in the first picture is what is typical for that channel: far
+lower. Most views came in the first days, and then it went quiet. No clipping campaign has paid out so far. Your results
+can be better or worse.
+
+**A gaming clip**
+
+<img src="images/result-clip.png" alt="YouTube Studio: 1.1K views and 444 unique viewers for a gaming clip" width="100%">
+
+**A Python lesson**
+
+<img src="images/result-lesson.png" alt="YouTube Studio: 1.1K views and 406 unique viewers for a Python lesson" width="100%">
+
+**Some of the lessons and explainers**
+
+<img src="images/result-lessons-row.png" alt="Five vertical lesson videos in different colours" width="100%">
+
 ## Start
 
 1. Pick a project above and read its **WARNINGS.md**.
